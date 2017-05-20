@@ -1,6 +1,6 @@
 What's this about?
 
-I am verz curious, what goes onto my machine.  I trust debs signed by Debian/Ubuntu, but no other.  So as long as there is no official Debian maintained SnapRAID out there, I have to do some checks myself.  Sigh.
+I am very curious, what goes onto my machine.  I trust debs signed by Debian/Ubuntu, but no other.  So as long as there is no official Debian maintained SnapRAID out there, I have to do some checks myself.  Sigh.
 
 
 - I do not do a functional audit, so I do not check the proper functioning.
