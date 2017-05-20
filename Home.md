@@ -11,3 +11,34 @@ My progress is tracked with two branches:
 
 - `sec-audit-high` is the newest commit examined (usually tracks `master`)
 - `sec-audit-low` is the oldest commit examined (so there is still a lot to do)
+
+
+# Compile
+
+This is the script which I use to compile SnapRAID:
+
+```
+#!/bin/bash
+
+cd "$(dirname "$0")/snapraid" || exit
+
+OOPS() { { printf 'OOPS:'; printf ' %q' "$@"; printf '\n\n'; } >&2; exit 23; }
+e() { local r="$?"; echo "$@" || OOPS echo "$@"; return $r; }
+x() { e =====================================; e exec "$@"; e -------------------------------------; "$@"; e -------------------------------------; e ret$? "$@"; e; }
+o() { x "$@" || OOPS exec status $?: "$@"; }
+
+git_status_clean()
+{
+local v
+v="$(git status --porcelain)" || return
+[ -z "$v" ]
+false
+}
+
+o git_status_clean
+o autoreconf -i
+o ./configure
+o make clean all
+o git_status_clean
+o sudo make install
+```
