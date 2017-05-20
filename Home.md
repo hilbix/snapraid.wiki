@@ -5,6 +5,7 @@ I am very curious, what goes onto my machine.  I trust debs signed by Debian/Ubu
 - I do not do a functional audit, so I do not check the proper functioning.
 - All I do is to look for obvious things under Linux.
 - **All changes to Windows only code are ignored by me!**
+- Only the `master` branch is examined.
 
 My progress is tracked with two branches:
 
