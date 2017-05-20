@@ -32,7 +32,6 @@ git_status_clean()
 local v
 v="$(git status --porcelain)" || return
 [ -z "$v" ]
-false
 }
 
 o git_status_clean
