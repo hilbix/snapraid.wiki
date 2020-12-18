@@ -1,3 +1,5 @@
+> [Cirrus-CI branch](https://cirrus-ci.com/github/hilbix/snapraid)
+
 What's this about?
 
 I am very curious, what goes onto my machine.  I trust debs signed by Debian/Ubuntu, but no other.  So as long as there is no official Debian maintained SnapRAID out there, I have to do some checks myself.  Sigh.
